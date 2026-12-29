@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ukraine",
+  "version": "1.0.0",
+  "name": "Україна",
+  "description": "Вишиванки, козацька зброя, символіка, кухня та українське подвір'я.",
+  "environment": "*",
+  "icon": "assets/ukraine/icon.png",
+  "entrypoints": {
+    "main": [
+      "ua.mod.UkraineMod"
+    ],
+    "client": [
+      "ua.mod.UkraineClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

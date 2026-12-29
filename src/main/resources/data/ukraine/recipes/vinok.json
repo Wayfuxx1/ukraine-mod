@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCD",
+    "S S"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:poppy"
+    },
+    "C": {
+      "item": "minecraft:cornflower"
+    },
+    "D": {
+      "item": "minecraft:dandelion"
+    },
+    "S": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "item": "ukraine:vinok",
+    "count": 1
+  }
+}

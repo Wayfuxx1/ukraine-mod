@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ukraine:block/flag_ukraine",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "ukraine:block/flag_ukraine",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ukraine:block/flag_ukraine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ukraine:block/flag_ukraine",
+      "y": 270
+    }
+  }
+}

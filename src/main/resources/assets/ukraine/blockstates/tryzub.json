@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ukraine:block/tryzub",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "ukraine:block/tryzub",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ukraine:block/tryzub",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ukraine:block/tryzub",
+      "y": 270
+    }
+  }
+}
